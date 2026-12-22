@@ -1,0 +1,15 @@
+Kızı Antigone ile beraber Thebai'yı terkeden Oidipus birtakım maceralardan sonra Kolonos'ta sakin ölüme kavuşunca <sup>(1)</sup> Antigone Thebai'a döndü. Orada Oidipus'un oğulları Polyneikes ile Eteokles, babalarının bedduasına uğramamak için, her türlü çekişmeden kaçınıyorlar ve sırası ile birer sene hükümdarlık ediyorlardı. Fakat günün birinde Eteokles kendisini kâfi derecede kuvvetli hissederek, sırası geldiği halde hükümeti kardeşine devretmek istemedi. Polyneikes, Argos şehrine kaçtı, oranın hükümdarı Adrastos'un kızı ile evlendi ve diğer altı kumandanla birlikte Thebai'a karşı harbe girişti. Kâhinlerin bütün ihtarlarına rağmen bu yedi kumandan yedi kapılı Thebai'a karşı yürüdüler; şehri kuşattılar; ve zaferden emin olarak hücumu kaldırdılar. Bu tehlikeli anda kâhin Teiresias, bir vatandaş kendini isteğiyle kurban ederse şehrin kurtulacağını, Oidipus'un öldürdüğü ejderhadan dolayı hâlâ Thebai'a kızgın olan Savaş Tanrısı Ares'in yumuşayacağını bildirdi <sup>(2)</sup>. Bunun üzerine Kreon'un oğlu Megareus ejderhanın mağarasının üst tarafındaki surda kendini öldürdü ve şehrin talihini değiştirdi. Bu sırada surlara tırmanmış bulunan Argos'lu muharip Kapaneus, Tanrıların sarih emirlerine rağmen, şehri ateşe vermek istediği için, Zeus'un bir yıldırımı ile yere serildi. Oidipus'un oğulları Polyneikes ile Eteokles şehrin kapılarından birinin önünde karşılaşıarak birbirlerini öldürdüler. Argos'lular da hep birden dağılıp kaçtılar.
+
+Thebai şehrinin hükümdarlığı, en yakın akraba sıfatıyla, Lokaste'nin erkek kardeşi ve ölen delikanlıların dayısı Kreon'a kaldı. Kreon derhal Eteokles için muhteşem bir cenaze merasimi yaptırdı, fakat tellâllar vasıtasıyla ayrıca şu emri de halka bildirdi; düşmanların, bu meyanda Polyneikes'in cesedi çıplak olarak harp meydanında bırakılacak ve vahşi hayvanlara terk
+
+(1) Sophokles : *Oidipus Kolonos'ta*
+
+(2) Oidipus'un öldürdüğü ejderha Savaş Tanrısı Ares'in oğluydu.
+
+edilecekti. Ölüyü gömmeye ve ona, ölülere mahsus merasim yaparak, saygı göstermeye kalkışacak olanın cezası ölümdü. Böyle keyfi bir emre itaat edileceğinden kendisi de şüphे ettiği için Polyneikes'in cesedinin başına nöbetçiler koydu <sup>(1)</sup>.
+
+Böyle bir emir hem Yunanlıların umumiyetle kabul ettikleri âdet ve kanunlara aykırı idi, hem de kızkardeşinin oğlu gibi yakın bir akrabasına ve şehrin eski hükümdarına, sarih haklarını silâ kuvvetiyle elde etmek istedi diye, ölümünde hakarete kalkışmak kabalık ve hissizlikti. Böyle bir hareket aynı zamanda Tanrılara karşı da bir cürüm teşkil ediyordu: Çünkü Tanrılar ölülerin gömülmesini herkes için, bilhassa ölünün akrabaları için mukaddes bir vazife sayıyorlardı. Kreon'un mânasız bir gurur ve ihtirasa kapılarak ilân ettirdiği yasak bu yüzden şehirde umumi bir memnuniyetsizliğe ve halk arasında homurdanmalara sebep oldu. Antigone bu haberi duyar duymaz, her tehlikeyi göze alarak, sevgili kardeşini gömmeye ve ona karşı mukaddes kardeşlik vazifesini yapmağa karar verdi.
+
+Antigone tragedyası işte buradan başlamaktadır.
+
+(1) Auskhylos: *Thebai'a karşı yedi kumandan*

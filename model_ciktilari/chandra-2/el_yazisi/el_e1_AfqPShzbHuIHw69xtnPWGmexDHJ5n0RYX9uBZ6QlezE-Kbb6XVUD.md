@@ -1,0 +1,32 @@
+İLKLER
+
+- • ilk yerli roman: Şensettin Söni / Taşgök-1 Talot ve fitrat
+- • ilk çeviri roman: Yusuf Kemal Paşa / Telenat
+- • ilk tarihî roman: Nâzım Kemal / Cezmî
+- • ilk edebî roman: Nâzım Kemal / İntibah
+- • ilk realist roman: R.M. Erem / Arabo Sevdası
+- • ilk kâğı roman: Nâzım-ı Neâm / Korkutk
+- • ilk psikolojik roman: Mehmet Rıf / Eylül
+- • ilk postolojik roman: Nâzım-ı Neâm / Zehra
+- • ilk kâğı şiiri: Muallim Naci / Kâğıla Kızların Sırtı
+- • ilk postolojik şiiri: Abdülhak H.T / Sahra
+- • ilk postolojik şiir: A.H.T / Voliden
+- • Kağıyaz ilk şiir: A.H.T / Eşber
+- • İlk yerli tiyatro: Sınas / Şair Eylemesi
+- • İlk yerli tiyatro: A.H.T / Nesteren
+- • Arzuyla yazılan ilk tiyatro: A.H.T / Eşber
+- • Heceye " " : A.H.T / Nesteren
+
+- • Şahnelânes ilk tiyatro: Nâzım K / Vaton Yahut Silistre
+- • İlk resmi Türkçe gazete: Takvîm-i Vâkayi
+- • İlk yerli resmi gazete: Cevâde-i Havâdis
+- • İlk özel Türkçe gazete: Tercümân-ı Ahval
+- • İlk makale: Sınas / Tercümân-ı Ahval Mukaddimesi
+- • İlk antoloji: Ziya Paşa / Horabat
+- • İlk raporlu örnek: Ziya Paşa / Rûya
+- • İlk edebî bilgiler kitabı: R.M.E / Talim-i Edebiyat
+- • İlk atavizleri kitabı: Sınas / Durub-ı Emsal-i Osmaniye
+- • İlk hikâye: A.M. Efendi / Zetaif-i Eviyet
+- • İlk mizah dergisi: Teodır Kasap / Diyojen
+- • Batılı atavizler ilk öykü örnekleri: Samipazogade S / Küçük Seydi
+- • İlk dergi: Muşif Paşa / Neomua-- Fârun
