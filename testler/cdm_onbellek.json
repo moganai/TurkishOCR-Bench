@@ -3694,5 +3694,225 @@
 "n = \\frac{\\check{p} * \\check{q} * Z^2_{\\alpha/2}}{d^2}\u0000n = \\frac{\\ddot{p} * \\check{q} * Z_{\\alpha/2}^2}{d^2}": {
 "f1": 0.938,
 "derlendi": true
+},
+"Zij=Yij [X0/Xj]bj\u0000Z_{ij}=Y_{ij}\\ [X0/Xj]b_{j}": {
+"f1": 1.0,
+"derlendi": true
+},
+"\\alpha[\\lambda\\Delta\\phi_{r}^{s}]_{L1} + \\beta[\\lambda\\Delta\\phi_{r}^{s}]_{L2} = (e_{r}^{s} \\bullet \\Delta\\xi_{r} + c\\Delta\\delta t_{r}) + ([\\Delta\\rho_{r}^{s}]_{OR} - c\\Delta\\delta t^{s} + \\Delta T_{r}^{s} + [\\Delta\\rho_{r}^{s}]_{EtOl} + \\Delta p_{r}^{s}) + \\Delta m_{r}^{s} + \\Delta\\varepsilon_{r}^{s}\u0000\\alpha[\\lambda\\Delta\\phi_r^S]_{L1} + \\beta[\\lambda\\Delta\\phi_r^S]_{L2} = (e_r^S \\cdot \\Delta\\xi_r + c\\Delta\\delta t_r) + ([\\Delta\\rho_r^S]_{OR} - c\\Delta\\delta t^S + \\Delta T_r^S + [\\Delta\\rho_r^S]_{EtOl} + \\Delta p_r^S) + \\Delta m_r^S + \\Delta\\varepsilon_r^S": {
+"f1": 0.871,
+"derlendi": true
+},
+"f(x; \\alpha, \\beta, \\xi) = \\frac{2\\alpha\\beta\\left(\\frac{x}{\\sigma^2}exp\\left(\\frac{-x^2}{2\\sigma^2}\\right)\\right)\\left(1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)^{\\beta-1}exp\\left\\{-\\alpha\\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}}{\\left(\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)^{\\beta+1}\\left(1+exp\\left\\{-\\alpha\\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}\\right)^2}\u0000f(x;\\alpha,\\beta,\\xi) = \\frac{2\\alpha\\beta\\left(\\frac{x}{\\sigma^2}exp\\left(\\frac{-x^2}{2\\sigma^2}\\right)\\right)\\left(1-exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)^{\\beta-1}exp\\left\\{-\\alpha\\left[\\frac{1-exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}}{\\left(exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)^{\\beta+1}\\left(1+exp\\left\\{-\\alpha\\left[\\frac{1-exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}^2}": {
+"f1": null,
+"derlendi": false
+},
+"f(x; \\alpha, \\beta, \\xi) = \\sum_{p,q=0}^{\\infty} v_{p,q}(\\beta(1+q)+p) \\ast \\left(\\frac{x}{\\sigma^2} exp\\left(\\frac{-x^2}{2\\sigma^2}\\right)\\right)\\left(1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)^{(\\beta(1+q)+p-1}\u0000* \\left( \\frac{x}{\\sigma^2} exp \\left( \\frac{-x^2}{2\\sigma^2} \\right) \\right) \\left( 1 - exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^{(\\beta(1+q)+p-1)}": {
+"f1": 0.569,
+"derlendi": true
+},
+"+ 2 \\sum_{i=1}^{n} \\frac{\\alpha log \\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right] \\exp\\left\\{-\\alpha \\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}}{\\left(1+\\exp\\left\\{-\\alpha \\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}\\right) \\left[\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right]^{\\beta}}\u0000+ 2 \\sum_{i=1}^{n} \\frac{\\alpha log \\left[ \\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)} \\right] exp \\left\\{ -\\alpha \\left[ \\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)} \\right]^{\\beta} \\right\\}}{\\left( 1+exp \\left\\{ -\\alpha \\left[ \\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)} \\right]^{\\beta} \\right\\}} \\left[ \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right]^{\\beta}}": {
+"f1": null,
+"derlendi": false
+},
+"\\frac{\\partial l}{\\partial \\sigma} = \\sum_{i=1}^{n} \\frac{1}{\\left(\\frac{x}{\\sigma^2} \\exp \\left(\\frac{-x^2}{2\\sigma^2}\\right)\\right)} \\frac{\\partial \\left(\\frac{x}{\\sigma^2} \\exp \\left(\\frac{-x^2}{2\\sigma^2}\\right)\\right)}{\\partial \\sigma}\u0000\\frac{\\partial l}{\\partial \\sigma} = \\sum_{i=1}^{n} \\frac{1}{\\left( \\frac{x}{\\sigma^2} exp \\left( -\\frac{x^2}{2\\sigma^2} \\right) \\right)} \\frac{\\partial \\left( \\frac{x}{\\sigma^2} exp \\left( -\\frac{x^2}{2\\sigma^2} \\right) \\right)}{\\partial \\sigma}": {
+"f1": 1.0,
+"derlendi": true
+},
+"- \\alpha \\sum_{i=1}^{n} \\frac{\\beta \\left(\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)^{\\beta} \\left(1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)^{\\beta-1} + \\beta \\left(1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)' \\left(1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)^{\\beta} \\left(\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)}{\\left(\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right)^{2\\beta}}\u0000- \\alpha \\sum_{i=1}^{n} \\frac{\\beta \\left( \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^{\\beta} \\left( 1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^{\\beta-1} + \\beta \\left( 1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)' \\left( 1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^{\\beta} \\left( \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)}{\\left( \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^{\\beta}}": {
+"f1": 0.995,
+"derlendi": true
+},
+"- 2 \\sum_{i=1}^{n} \\frac{1}{\\left(1 + \\exp\\left\\{-\\alpha \\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}\\right)} \\frac{\\partial \\left(1 + \\exp\\left\\{-\\alpha \\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}\\right)}{\\partial \\sigma}\u0000- 2 \\sum_{i=1}^{n} \\frac{1}{\\left( 1 + exp \\left\\{ -\\alpha \\left[ \\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)} \\right]^{\\beta} \\right\\}} \\frac{\\partial \\left( 1 + exp \\left\\{ -\\alpha \\left[ \\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)} \\right]^{\\beta} \\right\\}}{\\partial \\sigma}": {
+"f1": null,
+"derlendi": false
+},
+"\\frac{dI}{dV} = -\\frac{I_o}{aV_t} \\left(1 + R_s \\frac{dI}{dV}\\right) e^{\\frac{V+IR_s}{aV_t}} - \\frac{1}{R_p} \\left(1 + R_s \\frac{dI}{dV}\\right)\u0000\\frac{dI}{dV} = -\\frac{I_o}{aV_t}\\left(1 + R_S \\frac{dI}{dV}\\right) e^{\\frac{V+IR_S}{aV_t}} - \\frac{1}{R_p}\\left(1 + R_S \\frac{dI}{dV}\\right)": {
+"f1": 0.94,
+"derlendi": true
+},
+"\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_o}{aV_t} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right) e^{\\frac{V_{mpp}+I_{mpp}R_s}{aV_t}} + \\frac{1}{R_p} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right)\u0000\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_o}{aV_t}\\left(1 - R_S \\frac{I_{mpp}}{V_{mpp}}\\right) e^{\\frac{V_{mpp}+I_{mpp}R_S}{aV_t}} + \\frac{1}{R_p}\\left(1 - R_S \\frac{I_{mpp}}{V_{mpp}}\\right)": {
+"f1": 0.955,
+"derlendi": true
+},
+"I_{sc} = I_{pv} - \\frac{(I_{pv}R_p - V_{oc}) \\left(e^{\\frac{I_{sc}R_s}{aV_t}} - 1\\right)}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p} - \\frac{I_{sc}R_s}{R_p}\u0000I_{sc} = I_{pv} - \\frac{\\left(I_{pv}R_p - V_{oc}\\right)\\left(e^{\\frac{I_{sc}R_S}{aV_t}} - 1\\right)}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p} - \\frac{I_{sc}R_S}{R_p}": {
+"f1": 0.965,
+"derlendi": true
+},
+"I_{mpp} = I_{pv} - \\frac{(I_{pv}R_p - V_{oc}) \\left(e^{\\frac{V_{mpp}+I_{mpp}R_s}{aV_t}} - 1\\right)}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p} - \\frac{V_{mpp}+I_{mpp}R_s}{R_p}\u0000I_{mpp} = I_{pv} - \\frac{\\left(I_{pv}R_p - V_{oc}\\right)\\left(e^{\\frac{V_{mpp}+I_{mpp}R_S}{aV_t}} - 1\\right)}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p} -": {
+"f1": 0.873,
+"derlendi": true
+},
+"\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_{pv}R_p - V_{oc}}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p aV_t} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right) e^{\\frac{V_{mpp}+I_{mpp}R_s}{aV_t}} + \\frac{1}{R_p} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right)\u0000\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_{pv}R_p - V_{oc}}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p aV_t}\\left(1 - R_S \\frac{I_{mpp}}{V_{mpp}}\\right) e^{\\frac{V_{mpp}+I_{mpp}R_S}{aV_t}} + \\frac{1}{R_p}\\left(1 - R_S \\frac{I_{mpp}}{V_{mpp}}\\right)": {
+"f1": 0.966,
+"derlendi": true
+},
+"I_o = \\frac{I_{sc} - \\frac{V_{oc}-I_{sc}R_s}{R_p}}{e^{\\frac{V_{oc}}{aV_t}} - e^{\\frac{I_{sc}R_s}{aV_t}}}\u0000I_o = \\frac{I_{sc} - \\frac{V_{oc} - I_{sc}R_s}{R_p}}{e^{\\frac{V_{oc}}{aV_t}} - e^{\\frac{aV_t}{aV_t}}}": {
+"f1": 0.895,
+"derlendi": true
+},
+"UQI = \\frac{4\\sigma_{RI,CI}\\overline{RICI}}{(\\sigma_{RI}^2+\\sigma_{RCI}^2)(\\overline{RI}^2+\\overline{CI}^2)}\u0000UQI = \\frac{4\\sigma_{RI,CI}\\overline{R}I\\overline{C}I}{(\\sigma_{RI}^2+\\sigma_{R}CI^2)(\\overline{R}I^2+\\overline{C}I^2)}": {
+"f1": 0.963,
+"derlendi": true
+},
+"2Bi_{Bi}^x + 3O_O^x \\rightarrow 2V_{Bi}''' + 3V_O^{\\bullet\\bullet} + Bi_2O_3 \\uparrow\u00002Bi_{Bi}^{x} + 3O_{O}^{x} \\rightarrow 2V_{Bi}^{'''} + 3V_{O}^{**} + Bi_{2}O_{3} \\uparrow": {
+"f1": null,
+"derlendi": false
+},
+"2Na_{Na}^x + O_O^x \\rightarrow 2V_{Na}' + V_O^{\\bullet\\bullet} + Na_2O \\uparrow\u00002Na_{Na}^{x} + O_{O}^{x} \\rightarrow 2V_{Na}^{'} + V_{O}^{**} + Na_{2}O \\uparrow": {
+"f1": 0.926,
+"derlendi": true
+},
+"Sr^{2+} \\xrightarrow{Bi^{3+}} Sr_{Bi}' + V_O^{\\bullet\\bullet} + O_O^x\u0000Sr^{2+} \\xrightarrow{Bi^{3+}} Sr_{Bi}^{'} + V_{O}^{**} + O_{O}^{x}": {
+"f1": 0.909,
+"derlendi": true
+},
+"Cu^{2+} \\xrightarrow{Ti^{4+}} 2Cu_{Ti}'' + V_O^{\\bullet\\bullet} + O_O^x\u0000Cu^{2+} \\xrightarrow{Ti^{4+}} 2Cu_{Ti}^{''} + V_{O}^{**} + O_{O}^{x}": {
+"f1": null,
+"derlendi": false
+},
+"n = \\frac{\\check{p} * \\check{q} * Z^2_{\\alpha/2}}{d^2}\u0000n=\\frac{\\ddot{p}*\\ddot{q}*Z_{\\alpha/2}^{2}}{d^{2}}": {
+"f1": 0.875,
+"derlendi": true
+},
+"\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_o}{aV_t} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right) e^{\\frac{V_{mpp}+I_{mpp}R_s}{aV_t}} + \\frac{1}{R_p} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right)\u0000\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_o}{aV_t}\\left(1 - R_S \\frac{I_{mpp}}{V_{mpp}}\\right)e^{\\frac{V_{mpp}+I_{mpp}R_S}{aV_t}} + \\frac{1}{R_p}\\left(1 - R_S \\frac{I_{mpp}}{V_{mpp}}\\right)": {
+"f1": 0.955,
+"derlendi": true
+},
+"I_{sc} = I_{pv} - \\frac{(I_{pv}R_p - V_{oc}) \\left(e^{\\frac{I_{sc}R_s}{aV_t}} - 1\\right)}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p} - \\frac{I_{sc}R_s}{R_p}\u0000I_{sc} = I_{pv} - \\frac{\\left(I_{pv}R_p - V_{oc}\\right)\\left(\\frac{I_{sc}R_S}{e^{\\frac{V_{oc}}{aV_t}} - 1}\\right)}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p} - \\frac{I_{sc}R_S}{R_p}": {
+"f1": 0.915,
+"derlendi": true
+},
+"\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_{pv}R_p - V_{oc}}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p aV_t} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right) e^{\\frac{V_{mpp}+I_{mpp}R_s}{aV_t}} + \\frac{1}{R_p} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right)\u0000\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_{pv}R_p - V_{oc}}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p aV_t}\\left(1 - R_S \\frac{I_{mpp}}{V_{mpp}}\\right)e^{\\frac{V_{mpp}+I_{mpp}R_S}{aV_t}} + \\frac{1}{R_p}\\left(1 - R_S \\frac{I_{mpp}}{V_{mpp}}\\right)": {
+"f1": 0.966,
+"derlendi": true
+},
+"\\frac{(c_1 I_{sc} + c_2)(D-1)R_p + V_{oc}}{DR_p} E - I_{sc} \\left(1 + \\frac{R_s}{R_p}\\right) = 0\u0000\\frac{(c_1I_{sc}+c_2)(D-1)R_p+V_{oc}}{DR_p}E - I_{sc}\\left(1 + \\frac{R_S}{R_p}\\right) = 0": {
+"f1": 0.976,
+"derlendi": true
+},
+"\\left[\\frac{(c_1 I_{sc} + c_2)R_p(D-1) + V_{oc}}{D} F - V_{mpp} - I_{mpp}R_s\\right] \\frac{1}{R_p} - I_{mpp} = 0\u0000\\left[\\frac{(c_1I_{sc}+c_2)R_p(D-1)+V_{oc}}{D}F - V_{mpp} - I_{mpp}R_S\\right]\\frac{1}{R_p} - I_{mpp} = 0": {
+"f1": 0.98,
+"derlendi": true
+},
+"I_o = \\frac{I_{sc} - \\frac{V_{oc}-I_{sc}R_s}{R_p}}{e^{\\frac{V_{oc}}{aV_t}} - e^{\\frac{I_{sc}R_s}{aV_t}}}\u0000I_o = \\frac{I_{sc} - \\frac{V_{oc} - I_{sc}R_S}{R_p}}{\\frac{V_{oc}}{aV_t} - e^{\\frac{I_{sc}R_S}{aV_t}}}": {
+"f1": 0.935,
+"derlendi": true
+},
+"Zij=Yij [X0/Xj]bj\u0000Z_{ij} = Y_{ij} [X_0/X_j]^{b_j}": {
+"f1": 1.0,
+"derlendi": true
+},
+"S(i) = \\frac{b(i)-a(i)}{max(a(i),b(i)}\u0000S(i) = \\frac{b(i) - a(i)}{\\max(a(i), b(i))}": {
+"f1": 0.982,
+"derlendi": true
+},
+"Model 1: BO = \\alpha + \\beta_1 BA + \\beta_2 BA2 + + \\beta_3 DU94 + \\beta_3 DU01 + \\beta_4 trend + \\varepsilon\u0000Model 1: BO = \\alpha + \\beta_1 BA + \\beta_2 BA2 + \\beta_3 DU94 + \\beta_4 DU01 + \\beta_5 trend + \\epsilon": {
+"f1": 0.946,
+"derlendi": true
+},
+"Model 2: BO = \\alpha + \\beta_1 IBORC + \\beta_2 IBORC2 + + \\beta_3 DU94 + \\beta_3 DU01 + \\beta_4 trend + \\varepsilon\u0000Model 2: BO = \\alpha + \\beta_1 IBORC + \\beta_2 IBORC2 + \\beta_3 DU94 + \\beta_4 DU01 + \\beta_5 trend + \\epsilon": {
+"f1": 0.952,
+"derlendi": true
+},
+"\\widetilde{t}_{\\delta} = t_{\\delta} \\left( \\frac{\\gamma_0}{f_0} \\right)^{1/2} - \\frac{T(f_0-\\gamma_0) S_{\\hat{\\delta}}}{2 f_0^{1/2} s}\u0000\\tilde{t}_\\delta = t_\\delta \\left( \\frac{\\gamma_0}{f_0} \\right)^{1/2} - \\frac{T(f_0 - \\gamma_0) s_\\delta}{2f_0^{1/2} s}": {
+"f1": 0.958,
+"derlendi": true
+},
+"wi,d = tfi,d \\times log(n/dfi)\u0000w_{i,d} = t_{fi,d} \\times \\log(n/d_{fi})": {
+"f1": 1.0,
+"derlendi": true
+},
+"tfi,d = aza(fri,d / dfi)\u0000t_{fi,d} = aza(fri,d / d_{fi})": {
+"f1": 1.0,
+"derlendi": true
+},
+"P_{r,j}^{s} = \\rho_{r}^{s} + c.(\\delta t_{r} - \\delta t^{s}) + T_{r}^{s} + I_{r}^{s} + m_{r,j}^{s} + \\varepsilon_{r,P}^{s}\u0000P_{r,j}^s = \\rho_r^s + c.(\\delta t_r - \\delta t^s) + T_r^s + I_r^s + m_{r,j}^s + \\varepsilon_{r,p}^s": {
+"f1": 0.976,
+"derlendi": true
+},
+"\\Phi_{r,j}^{s} = \\rho_{r}^{s} + c.(\\delta t_{r} - \\delta t^{s}) + \\lambda_{j}N_{r,j}^{s} + T_{r}^{s} - I_{r}^{s} + m_{r,j}^{s} + \\varepsilon_{r,\\Phi}^{s}\u0000\\Phi_{r,j}^s = \\rho_r^s + c.(\\delta t_r - \\delta t^s) + \\lambda_j N_{r,j}^s + T_r^s - I_r^s + m_{r,j}^s + \\varepsilon_{r,\\phi}^s": {
+"f1": 0.98,
+"derlendi": true
+},
+"\\alpha[\\lambda\\Delta\\phi_{r}^{s}]_{L1} + \\beta[\\lambda\\Delta\\phi_{r}^{s}]_{L2} = (e_{r}^{s} \\bullet \\Delta\\xi_{r} + c\\Delta\\delta t_{r}) + ([\\Delta\\rho_{r}^{s}]_{OR} - c\\Delta\\delta t^{s} + \\Delta T_{r}^{s} + [\\Delta\\rho_{r}^{s}]_{EtOl} + \\Delta p_{r}^{s}) + \\Delta m_{r}^{s} + \\Delta\\varepsilon_{r}^{s}\u0000\\alpha[\\lambda\\Delta\\phi_r^s]_{L1} + \\beta[\\lambda\\Delta\\phi_r^s]_{L2} = (e_r^s \\cdot \\Delta\\xi_r + c\\Delta\\delta t_r) + ([\\Delta\\rho_r^s]_{OR} - c\\Delta\\delta t^s + \\Delta T_r^s + [\\Delta\\rho_r^s]_{ETOL} + \\Delta p_r^s) + \\Delta m_r^s + \\Delta\\varepsilon_r^s": {
+"f1": 0.965,
+"derlendi": true
+},
+"R_{Al} = \\frac{L_{Al}}{k_{AL}A_{PV}}\u0000R_{AL} = \\frac{L_{AL}}{k_{AL} A_{PV}}": {
+"f1": 0.857,
+"derlendi": true
+},
+"+ 2 \\sum_{i=1}^{n} \\frac{\\alpha log \\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right] \\exp\\left\\{-\\alpha \\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}}{\\left(1+\\exp\\left\\{-\\alpha \\left[\\frac{1-\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}{\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)}\\right]^{\\beta}\\right\\}\\right) \\left[\\exp\\left(\\frac{x^2}{2\\sigma^2}\\right)\\right]^{\\beta}}\u0000\\frac{\\partial l}{\\partial \\beta} =  \\frac{n}{\\beta} + \\sum_{i=1}^n \\log \\left[ 1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right] - \\sum_{i=1}^n \\log \\left[ \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right] \\\\ - \\sum_{i=1}^n \\alpha \\left[ \\frac{1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)}{\\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)} \\right]^\\beta \\log \\left[ \\frac{1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)}{\\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)} \\right] \\\\ + 2 \\sum_{i=1}^n \\frac{\\alpha \\log \\left\\{ \\frac{1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)}{\\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)} \\right\\} \\exp \\left\\{ -\\alpha \\left[ \\frac{1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)}{\\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)} \\right]^\\beta \\right\\}}{\\left( 1 + \\exp \\left\\{ -\\alpha \\left[ \\frac{1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)}{\\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)} \\right]^\\beta \\right\\} \\right) \\left[ \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right]^\\beta} \\\\ \\frac{\\partial l}{\\partial \\sigma} =  \\sum_{i=1}^n \\frac{1}{\\left( \\frac{x}{\\sigma^2} \\exp \\left( \\frac{-x^2}{2\\sigma^2} \\right) \\right)} \\frac{\\partial \\left( \\frac{x}{\\sigma^2} \\exp \\left( \\frac{-x^2}{2\\sigma^2} \\right) \\right)}{\\partial \\sigma} \\\\ + (\\beta - 1) \\sum_{i=1}^n \\frac{1}{1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)} \\frac{\\partial \\left( 1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)}{\\partial \\sigma} - (\\beta + 1) \\sum_{i=1}^n \\frac{1}{\\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)} \\frac{\\partial \\left( \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)}{\\partial \\sigma} \\\\ - \\alpha \\sum_{i=1}^n \\frac{\\beta \\left( \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^\\beta \\left( 1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^{\\beta-1} + \\beta \\left( 1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^\\beta \\left( 1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)' \\left( \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^\\beta}{\\left( \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right) \\right)^{2\\beta}} \\\\ - 2 \\sum_{i=1}^n \\frac{\\partial \\left( 1 + \\exp \\left\\{ -\\alpha \\left[ \\frac{1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)}{\\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)} \\right]^\\beta \\right\\} \\right)}{\\partial \\sigma} \\frac{1}{\\left( 1 + \\exp \\left\\{ -\\alpha \\left[ \\frac{1 - \\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)}{\\exp \\left( \\frac{x^2}{2\\sigma^2} \\right)} \\right]^\\beta \\right\\} \\right)}": {
+"f1": 0.213,
+"derlendi": true
+},
+"L2TWA(w_1A_1, w_2A_2, ..., w_mA_m) = \\bigoplus_{k=1}^{m} w_kA_k = \\Delta\\left(\\frac{\\sum_{k=1}^{m}(w_k \\times \\Delta^{-1}(A_k))}{\\sum_{k=1}^{m}(w_k)}\\right)\u0000L2TWA(w_1A_1, w_2A_2, \\dots, w_mA_m) = \\bigoplus_{k=1}^m w_k A_k = \\Delta \\left( \\frac{\\sum_{k=1}^m (w_k \\times \\Delta^{-1}(A_k))}{\\sum_{k=1}^m w_k} \\right)": {
+"f1": 0.985,
+"derlendi": true
+},
+"= \\Delta\\left(\\left(\\prod_{k=1}^{m}(\\Delta^{-1}(A_k))^{w_k}\\right)^{1/\\sum_{k=1}^{m}(w_k)}\\right)\u0000L2TWG(w_1A_1, w_2A_2, \\dots, w_mA_m) = \\bigotimes_{k=1}^m w_k \\times A_k \\\\ = \\Delta \\left( \\left( \\prod_{k=1}^m (\\Delta^{-1}(A_k))^{w_k} \\right)^{1/\\sum_{k=1}^m w_k} \\right)": {
+"f1": 0.36,
+"derlendi": true
+},
+"L2TOWG(w_1A_{(1)}, w_2A_{(2)}, ..., w_mA_{(m)}) = \\bigoplus_{k=1}^{m} w_m \\times A_{(k)} = \\Delta(\\prod_{k=1}^{m}(\\Delta^{-1}(A_k))^{w_k})\u0000L2TOWG(w_1A_{(1)}, w_2A_{(2)}, \\dots, w_mA_{(m)}) = \\bigoplus_{k=1}^m w_k \\times A_{(k)} = \\Delta \\left( \\prod_{k=1}^m (\\Delta^{-1}(A_{(k)}))^{w_k} \\right)": {
+"f1": 0.955,
+"derlendi": true
+},
+"L2TA((\\text{yüksek}; -), (\\text{tam}; -), (\\text{düşük}; +) (\\text{orta}; =))\u0000(k = 1, 2, \\dots, m)": {
+"f1": 0.196,
+"derlendi": true
+},
+"MAPE = \\frac{1}{n} \\sum_{i=1}^{n} \\left| \\frac{(a_i - b_i}{a_i} \\right| * 100\\%\u0000MAPE = \\frac{1}{n} \\sum_{i=1}^n \\left| \\frac{a_i - b_i}{a_i} \\right| \\times 100\\%": {
+"f1": 0.947,
+"derlendi": true
+},
+"I_{sc} = I_{pv} - \\frac{(I_{pv}R_p - V_{oc}) \\left(e^{\\frac{I_{sc}R_s}{aV_t}} - 1\\right)}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p} - \\frac{I_{sc}R_s}{R_p}\u0000I_{sc} = I_{pv} - \\frac{(I_{pv}R_p - V_{oc}) \\left( e^{\\frac{I_{sc}R_s}{aV_t}} - 1 \\right)}{\\left( \\frac{V_{oc}}{e^{\\frac{V_{oc}}{aV_t}} - 1} \\right) R_p} - \\frac{I_{sc}R_s}{R_p}": {
+"f1": 0.949,
+"derlendi": true
+},
+"I_{mpp} = I_{pv} - \\frac{(I_{pv}R_p - V_{oc}) \\left(e^{\\frac{V_{mpp}+I_{mpp}R_s}{aV_t}} - 1\\right)}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p} - \\frac{V_{mpp}+I_{mpp}R_s}{R_p}\u0000I_{mpp} = I_{pv} - \\frac{(I_{pv}R_p - V_{oc}) \\left( e^{\\frac{V_{mpp}+I_{mpp}R_s}{aV_t}} - 1 \\right)}{\\left( \\frac{V_{oc}}{e^{\\frac{V_{oc}}{aV_t}} - 1} \\right) R_p} - \\frac{V_{mpp}+I_{mpp}R_s}{R_p}": {
+"f1": 0.958,
+"derlendi": true
+},
+"\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_{pv}R_p - V_{oc}}{\\left(e^{\\frac{V_{oc}}{aV_t}} - 1\\right)R_p aV_t} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right) e^{\\frac{V_{mpp}+I_{mpp}R_s}{aV_t}} + \\frac{1}{R_p} \\left(1 - R_s \\frac{I_{mpp}}{V_{mpp}}\\right)\u0000\\frac{I_{mpp}}{V_{mpp}} = \\frac{I_{pv}R_p - V_{oc}}{\\left( \\frac{V_{oc}}{e^{\\frac{V_{oc}}{aV_t}} - 1} \\right) R_p aV_t} \\left( 1 - R_s \\frac{I_{mpp}}{V_{mpp}} \\right) e^{\\frac{V_{mpp}+I_{mpp}R_s}{aV_t}} + \\frac{1}{R_p} \\left( 1 - R_s \\frac{I_{mpp}}{V_{mpp}} \\right)": {
+"f1": 0.967,
+"derlendi": true
+},
+"I_o = \\frac{I_{sc} - \\frac{V_{oc}-I_{sc}R_s}{R_p}}{e^{\\frac{V_{oc}}{aV_t}} - e^{\\frac{I_{sc}R_s}{aV_t}}}\u0000I_o = \\frac{I_{sc} \\frac{V_{oc} - I_{sc}R_s}{R_p}}{e^{\\frac{V_{oc}}{aV_t}} - e^{\\frac{I_{sc}R_s}{aV_t}}}": {
+"f1": 0.987,
+"derlendi": true
+},
+"\\frac{\\partial \\rho E}{\\partial t} + \\frac{\\partial}{\\partial x_j} [u_j (\\rho E + P)] = - \\frac{\\partial q_i}{\\partial x_i} + \\partial \\left( \\frac{u_j \\sigma_{ij}}{dx_j} \\right)\u0000\\frac{\\partial \\rho E}{\\partial t} + \\frac{\\partial}{\\partial x_j} [u_j(\\rho E + P)] = - \\frac{\\partial q_i}{\\partial x_i} + \\partial \\left( \\frac{u_j \\sigma_{ij}}{\\partial x_j} \\right)": {
+"f1": 0.977,
+"derlendi": true
+},
+"RMSE = \\sqrt{\\frac{1}{K*L}\\sum_{i=0}^{K}\\sum_{j=0}^{L}(RI_{i,j} - CI_{i,j})^2}\u0000RMSE = \\sqrt{\\frac{1}{K \\cdot L} \\sum_{i=0}^K \\sum_{j=0}^L (RI_{i,j} - CI_{i,j})^2}": {
+"f1": 0.971,
+"derlendi": true
+},
+"PSNR = 20 * \\log_{10}\\frac{H^2}{\\sqrt{\\frac{1}{K*L}\\sum_{i=0}^{K}\\sum_{j=0}^{L}(RI_{i,j}-CI_{i,j})^2}}\u0000PSNR = 20 \\cdot \\log_{10} \\frac{H^2}{\\frac{1}{K \\cdot L} \\sum_{i=0}^K \\sum_{j=0}^L (RI_{i,j} - CI_{i,j})^2}": {
+"f1": 0.945,
+"derlendi": true
+},
+"UQI = \\frac{4\\sigma_{RI,CI}\\overline{RICI}}{(\\sigma_{RI}^2+\\sigma_{RCI}^2)(\\overline{RI}^2+\\overline{CI}^2)}\u0000UQI = \\frac{4\\sigma_{RI,CI}\\overline{RI}CI}{(\\sigma_{RI}^2 + \\sigma_{CI}^2)(\\overline{RI}^2 + \\overline{CI}^2)}": {
+"f1": 0.987,
+"derlendi": true
+},
+"F = \\frac{K\\Theta}{\\left(L + \\frac{l}{2}\\right)\\sin(\\phi - \\Theta)}\u0000F = \\frac{\\kappa\\Theta}{\\left(L + \\frac{l}{2}\\right) \\sin(\\phi - \\Theta)}": {
+"f1": 0.95,
+"derlendi": true
+},
+"\\sigma = \\frac{cK\\Theta\\cos(\\Theta)}{I\\sin(\\phi - \\Theta)}\u0000\\sigma = \\frac{cK\\Theta \\cos(\\Theta)}{l \\sin(\\phi - \\Theta)}": {
+"f1": 0.952,
+"derlendi": true
+},
+"\\sigma_{px}^2 = \\left( \\frac{r}{z_{\\frac{\\alpha}{2}}} \\right)^2 \\quad \\sigma_{px}^2 = \\left( \\frac{0,05}{1,96} \\right)^2 = 0,000650\u0000\\sigma_{px}^2 = \\left( \\frac{r}{z_{\\alpha}} \\right)^2 \\quad \\sigma_{px}^2 = \\left( \\frac{0,05}{1,96} \\right)^2 = 0,000650": {
+"f1": 0.974,
+"derlendi": true
+},
+"\\text{Ortalama hız} = \\frac{\\text{Toplam alınan yol}}{\\text{Zaman}}\u0000\\text{Ortalama } h_{12} = \\frac{\\text{Toplam alınan yol}}{\\text{Zaman}}": {
+"f1": 0.952,
+"derlendi": true
 }
 }

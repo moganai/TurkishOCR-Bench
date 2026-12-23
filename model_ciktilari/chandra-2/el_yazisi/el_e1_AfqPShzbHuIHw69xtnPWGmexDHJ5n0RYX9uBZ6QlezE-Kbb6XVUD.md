@@ -1,0 +1,34 @@
+İLKLER
+
+- • ilk yerli roman: Şensettin Söni / Taşsuçuk-ı Talat ve fitrat
+- • ilk çeviri roman: Yusuf Kemal Paşa / Telenat
+- • ilk tarihî roman: Nâzım Kemal / Cezmî
+- • ilk edebî roman: Nâzım Kemal / İntibah
+- • ilk realist roman: R.M. Erem / Arabo Sevdası
+- • ilk kâğı roman: Nâzım-ı Neâm / Koobisik
+- • ilk psikolojik roman: Mehmet Rıuf / Eylül
+- • ilk patolojik roman: Nâzım-ı Neâm / Zehre
+- • ilk naturalist roman: Nâzım-ı Neâm / Kâğıla Kızların Sıtkı
+- • ilk kâğı şiiri: Muallim Naci / Sahra
+- • ilk postromantik şiir: Abdullah H.T / Validen
+- • ilk postromantik şiir: A.H.T / Validen
+- • Kağıyaz ilk tiyatro: Sinos / Söir Evlenmesi
+- • İlk yerli tiyatro: Sinos / Söir Evlenmesi
+- • Arzuyla yazılan ilk tiyatro: A.H.T / Eşber
+- • " " : A.H.T / Nesteren
+- • Heceye " " : A.H.T / Nesteren
+
+- • Şahnelânes ilk tiyatro: Nâzım K / Veton Yahut Silistre
+- • İlk resmî Tarkac gazete: Takvim-i Vaka-i
+- • İlk yerli resmî gazete: Cevide-i Havâris
+- • İlk özel Tarkac gazete: Tercüman-ı Ahval
+- • İlk makale: Sinosi / Tercüman-ı Ahval Mukaddimesi
+- • İlk antoloji: Ziya Paşa / Horabat
+- • İlk raporaj örneği: Ziya Paşa / Rûya
+- • İlk edebî bilgiler kitabı: R.M.E / Talim-i Edebiyat
+- • İlk atavizleri kitabı: R.M.E / Talim-i Edebiyat
+- • İlk hikâye: A.M. Efendi / Zetaif-i Emele-i Osmaniye
+- • İlk mizah dergisi: Sinosi / Durub-ı Emele-i Osmaniye
+- • Batılı atavizler örneği: Teodır Kasap / Divyofen
+- • İlk dergi örneği: Muşif Paşa / Neomua-- Fârun
+- • İlk dergi örneği: Muşif Paşa / Neomua-- Fârun

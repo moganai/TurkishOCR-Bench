@@ -11,7 +11,7 @@ from pathlib import Path
 
 AD = {"Muse": "Muse Spark 1.3", "Gemma": "Gemma-4-31B", "Qwen3.8": "Qwen3.8-flash-next", "DeepSeek": "DeepSeek-v4.1-flash",
       "mimo": "MiMo-v2.6-pro", "qwen3.5-9b": "Qwen3.5-9B", "dots-ocr": "dots.ocr", "moganocr-tr": "MoganOCR-TR (2B)", "ongun-ocr": "OngunOCR",
-      "qwen3-vl-30b": "Qwen3-VL-30B", "deepseek-ocr-2": "DeepSeek-OCR-2", "qwen3.5-2b": "Qwen3.5-2B", "nemotron-3.5": "Nemotron 3.5 Super VL", "minimax-m3.1": "MiniMax M3.1 Flash", "paddleocr-vl-1.6": "PaddleOCR-VL-1.6", "glm-ocr": "GLM-OCR", "indra-ocr": "Indra OCR", "gpt-6.1-sol": "GPT-6.1 Sol", "mistral-large-4": "Mistral Large 4"}
+      "qwen3-vl-30b": "Qwen3-VL-30B", "deepseek-ocr-2": "DeepSeek-OCR-2", "qwen3.5-2b": "Qwen3.5-2B", "nemotron-3.5": "Nemotron 3.5 Super VL", "minimax-m3.1": "MiniMax M3.1 Flash", "paddleocr-vl-1.6": "PaddleOCR-VL-1.6", "glm-ocr": "GLM-OCR", "indra-ocr": "Indra OCR", "gpt-6.1-sol": "GPT-6.1 Sol", "mistral-large-4": "Mistral Large 4", "moganocr-tr-1.5": "MoganOCR-TR-1.5 (2B)", "chandra-2": "Chandra 2"}
 KAT = {"akademik": "Akademik", "el_yazisi": "El yazısı", "fis_fatura_form": "Fiş / fatura / form", "formul": "Formül", "kitap": "Kitap",
        "resmi_eski": "Resmî eski", "resmi_yeni": "Resmî yeni", "slayt": "Slayt", "tablo": "Tablo", "taranmis": "Taranmış"}
 

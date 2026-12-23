@@ -4984,5 +4984,544 @@
   "tob_v2": {
    "skor": 68.9128281621184
   }
+ },
+ "moganocr-tr-1.5": {
+  "oku_skor": 91.73517287662699,
+  "aile": {
+   "metin": 0.9345473488756033,
+   "turkce": 0.9929111350905442,
+   "sayi": 0.9806799281230589,
+   "tablo": 0.8101528354899216,
+   "formul": 0.8995221375291373,
+   "tire": 0.8862969874893538,
+   "olmamali": NaN
+  },
+  "aile_kategori": {
+   "metin": {
+    "akademik": 0.9823168531216168,
+    "el_yazisi": 0.6239130434782608,
+    "fis_fatura_form": 0.9856459330143541,
+    "formul": 0.9530309112806102,
+    "kitap": 0.9683426443202979,
+    "resmi_eski": 0.9762996941896025,
+    "resmi_yeni": 0.9809104258443465,
+    "slayt": 0.9771689497716894,
+    "tablo": 0.9824304538799414,
+    "taranmis": 0.9154145798553144
+   },
+   "turkce": {
+    "akademik": 0.9906927804718096,
+    "el_yazisi": 0.9850746268656716,
+    "fis_fatura_form": 0.9977425417467759,
+    "formul": 0.9977863046044865,
+    "kitap": 0.9937389644786041,
+    "resmi_eski": 0.998886076324126,
+    "resmi_yeni": 0.9804958440048656,
+    "slayt": 1.0,
+    "tablo": 0.9999584838294515,
+    "taranmis": 0.9847357285796517
+   },
+   "sayi": {
+    "akademik": 0.9935358758888171,
+    "el_yazisi": 0.8770949720670391,
+    "fis_fatura_form": 0.9925187032418953,
+    "formul": 0.9698138901497957,
+    "kitap": 0.9935233160621761,
+    "resmi_eski": 0.9976617303195635,
+    "resmi_yeni": 0.9973992197659298,
+    "slayt": 1.0,
+    "tablo": 0.9967388772420219,
+    "taranmis": 0.9885126964933495
+   },
+   "tablo": {
+    "akademik": 0.6796875,
+    "el_yazisi": 0.625,
+    "fis_fatura_form": null,
+    "formul": 0.9826388888888888,
+    "kitap": null,
+    "resmi_eski": 0.7740384615384616,
+    "resmi_yeni": null,
+    "slayt": 0.8695652173913043,
+    "tablo": 0.9121050985298718,
+    "taranmis": 0.8280346820809249
+   },
+   "formul": {
+    "akademik": 0.7329666666666667,
+    "el_yazisi": 1.0,
+    "fis_fatura_form": null,
+    "formul": 0.9361286363636363,
+    "kitap": null,
+    "resmi_eski": null,
+    "resmi_yeni": null,
+    "slayt": 1.0,
+    "tablo": 0.8285153846153845,
+    "taranmis": null
+   },
+   "tire": {
+    "akademik": 0.963963963963964,
+    "el_yazisi": 0.5,
+    "fis_fatura_form": null,
+    "formul": 0.7333333333333333,
+    "kitap": 0.9647887323943662,
+    "resmi_eski": 0.9896193771626297,
+    "resmi_yeni": null,
+    "slayt": 1.0,
+    "tablo": 0.9879518072289156,
+    "taranmis": 0.9507186858316222
+   },
+   "olmamali": {
+    "akademik": null,
+    "el_yazisi": null,
+    "fis_fatura_form": null,
+    "formul": null,
+    "kitap": null,
+    "resmi_eski": null,
+    "resmi_yeni": null,
+    "slayt": null,
+    "tablo": null,
+    "taranmis": null
+   }
+  },
+  "test_sayisi": {
+   "metin": 14639,
+   "turkce/sapka": 1534,
+   "turkce/buyuk_I": 2759,
+   "turkce/diger": 54959,
+   "sayi": 16562,
+   "tablo": 5711,
+   "formul": 258,
+   "tire": 1501,
+   "olmamali": 0
+  },
+  "birim_orani": {
+   "metin": 0.9558713026846096,
+   "turkce/sapka": 0.9719687092568449,
+   "turkce/buyuk_I": 0.9971003986951794,
+   "turkce/diger": 0.9983442202369038,
+   "sayi": 0.9867165801231735,
+   "tablo": 0.896515496410436,
+   "formul": 0.9244751937984497,
+   "tire": 0.9613590939373751,
+   "olmamali": 0.0
+  },
+  "teshis": {
+   "turkce_fazla_aksan": 35,
+   "sayi_eksik_yanlis": 146,
+   "kapsam_eksik": 75,
+   "ust_alt_parca": 763,
+   "ust_alt_bulunan": 564,
+   "formul_kalan": 65,
+   "metin_diger": 494,
+   "turkce_atlanan": 605,
+   "sira_bulunamadi": 22,
+   "tablo_iliski": 299,
+   "metin_aksan": 111,
+   "turkce_ş/s": 27,
+   "metin_buyuk_kucuk": 41,
+   "turkce_şapka": 37,
+   "turkce_İ/I": 3,
+   "tablo_hucre_yok": 162,
+   "sayi_bicim": 72,
+   "turkce_ı/i": 21,
+   "turkce_ğ/g": 6,
+   "turkce_diger": 6,
+   "tablo_tablo_yok": 130,
+   "sira_ters": 2,
+   "turkce_ç/c": 8,
+   "sayi_ayirici_cevrildi": 2,
+   "sayi_vision_celiskili_kalan": 1,
+   "turkce_ü/u": 5
+  },
+  "iz_temel_degil": 91.73517287662699,
+  "iz_incelenmis": 91.74361767070155,
+  "iz_sentetik_haric": 91.60967516197177,
+  "ayrik": {
+   "skor": 93.7098729894052,
+   "kategori": {
+    "akademik": 94.0663783123051,
+    "el_yazisi": 76.85137737351619,
+    "fis_fatura_form": 99.19690593343418,
+    "formul": 93.61286363636363,
+    "kitap": 98.0098414313861,
+    "resmi_eski": 94.73010679068766,
+    "resmi_yeni": 98.62684965383806,
+    "slayt": 97.44556945271657,
+    "tablo": 91.21050985298717,
+    "taranmis": 93.34832745681724
+   }
+  },
+  "hukum": {
+   "temiz": 0.6831663466087778,
+   "duzeltilebilir": 0.06962631154156577,
+   "guvenilmez": 0.24720734184965626,
+   "kategori_temiz": {
+    "akademik": 0.75,
+    "el_yazisi": 0.38,
+    "fis_fatura_form": 0.82,
+    "formul": 0.4166666666666667,
+    "kitap": 0.9,
+    "resmi_eski": 0.7586206896551724,
+    "resmi_yeni": 0.8571428571428571,
+    "slayt": 0.8571428571428571,
+    "tablo": 0.5666666666666667,
+    "taranmis": 0.5254237288135594
+   },
+   "en_kotu_kategori": "el_yazisi",
+   "en_kotu_kategori_temiz": 0.38,
+   "ceza": 2.5197439857437756,
+   "kategori_kullanilabilirlik": {
+    "akademik": 0.906950377697275,
+    "el_yazisi": 0.5874573230833127,
+    "fis_fatura_form": 0.9051381233458173,
+    "formul": 0.7495339773390668,
+    "kitap": 0.9389483510566253,
+    "resmi_eski": 0.9030325539237107,
+    "resmi_yeni": 0.9615025555261231,
+    "slayt": 0.924376538547581,
+    "tablo": 0.8296928810407195,
+    "taranmis": 0.7465084842613455
+   },
+   "ornek_turleri": {
+    "kritik/sayi": 162,
+    "kritik/formul": 31,
+    "orta/sira": 16,
+    "orta/tablo_yapisi": 36,
+    "orta/harf": 210,
+    "orta/tire": 10,
+    "kritik/eksik": 47,
+    "kritik/eksik_metin": 20,
+    "orta/turkce": 121,
+    "hafif/buyuk_kucuk_baslik": 17,
+    "kritik/yanlis_kelime": 49,
+    "orta/aksan": 17,
+    "kritik/tablo_hucre_yeri": 88,
+    "orta/formul_kucuk_fark": 15,
+    "orta/buyuk_kucuk": 33,
+    "orta/eksik": 27,
+    "hafif/noktalama": 25,
+    "orta/turkce_kelime": 7,
+    "orta/fazla": 16,
+    "kritik/fazla": 5,
+    "orta/dipnot_isareti": 8,
+    "orta/formul_buyuk_kucuk": 7
+   }
+  },
+  "temiz": {
+   "skor": 68.31663466087778
+  },
+  "kullanilabilirlik": {
+   "skor": 84.53141165821577
+  },
+  "tob": {
+   "skor": 91.91454398282292,
+   "metin_tr": 91.00101061165209,
+   "tablo": 86.94672099127845,
+   "formul": 97.7959003455382,
+   "temel_degil": 91.91454398282292
+  },
+  "duyarlilik": {
+   "yarilanma3_turkce2.5": 85.5670011192533,
+   "yarilanma10_turkce2.5": 90.76873621211098,
+   "yarilanma5_turkce1.0": 88.64246948132198
+  },
+  "ek_olcu": {
+   "kapi": 0.0,
+   "kapsam": 0.9925534761230429,
+   "fazlalik": 0.016972314031913054,
+   "chrf_p": 0.9860071872004376,
+   "chrf_r": 0.9796034895189296,
+   "chrf": 0.9806032082682137,
+   "der_eksik": 0.0021689414456775987,
+   "der_fazla": 0.00029097083259100557,
+   "nokta": 0.0010704790462559449,
+   "morf": {
+    "kelime": 119352,
+    "cozumsuz": 135,
+    "gercek_kelime": 197,
+    "kok": 110,
+    "eksik_kelime": 474,
+    "yalniz_aksan": 124,
+    "buyuk_kucuk": 33,
+    "ek": 69
+   },
+   "kok_dogruluk": 0.9951069106508479,
+   "ek_dogruluk": 0.9994218781419666
+  },
+  "tob_v2": {
+   "skor": 88.05965967440339
+  }
+ },
+ "chandra-2": {
+  "oku_skor": 85.83615208583124,
+  "aile": {
+   "metin": 0.795606718136478,
+   "turkce": 0.8772953469638317,
+   "sayi": 0.9332407465467126,
+   "tablo": 0.7714157018245614,
+   "formul": 0.9365766083916085,
+   "tire": 0.8360340032866829,
+   "olmamali": NaN
+  },
+  "aile_kategori": {
+   "metin": {
+    "akademik": 0.8484301696138579,
+    "el_yazisi": 0.5173913043478261,
+    "fis_fatura_form": 0.8963317384370016,
+    "formul": 0.8089120835006022,
+    "kitap": 0.8553693358162632,
+    "resmi_eski": 0.867737003058104,
+    "resmi_yeni": 0.7782672540381792,
+    "slayt": 0.867579908675799,
+    "tablo": 0.794289897510981,
+    "taranmis": 0.7217584863661658
+   },
+   "turkce": {
+    "akademik": 0.9507359348266794,
+    "el_yazisi": 0.8186813186813187,
+    "fis_fatura_form": 0.7932459403945278,
+    "formul": 0.9390682015883954,
+    "kitap": 0.9670358027973633,
+    "resmi_eski": 0.7818529593273621,
+    "resmi_yeni": 0.8373573300135811,
+    "slayt": 0.9795991410164638,
+    "tablo": 0.7907719583829863,
+    "taranmis": 0.9146048826096389
+   },
+   "sayi": {
+    "akademik": 0.978021978021978,
+    "el_yazisi": 0.8212290502793296,
+    "fis_fatura_form": 0.9682044887780549,
+    "formul": 0.783250113481616,
+    "kitap": 0.9987046632124352,
+    "resmi_eski": 0.9976617303195635,
+    "resmi_yeni": 0.893368010403121,
+    "slayt": 0.9636363636363636,
+    "tablo": 0.945259725133939,
+    "taranmis": 0.9830713422007256
+   },
+   "tablo": {
+    "akademik": 0.984375,
+    "el_yazisi": 0.325,
+    "fis_fatura_form": null,
+    "formul": 0.6440972222222222,
+    "kitap": null,
+    "resmi_eski": 0.8004807692307693,
+    "resmi_yeni": null,
+    "slayt": 0.8695652173913043,
+    "tablo": 0.8833281201126055,
+    "taranmis": 0.8930635838150289
+   },
+   "formul": {
+    "akademik": 0.97255,
+    "el_yazisi": 0.9791909090909091,
+    "fis_fatura_form": null,
+    "formul": 0.8946113636363637,
+    "kitap": null,
+    "resmi_eski": null,
+    "resmi_yeni": null,
+    "slayt": 1.0,
+    "tablo": 0.8365307692307693,
+    "taranmis": null
+   },
+   "tire": {
+    "akademik": 0.9369369369369369,
+    "el_yazisi": 0.375,
+    "fis_fatura_form": null,
+    "formul": 0.9333333333333333,
+    "kitap": 0.8943661971830986,
+    "resmi_eski": 0.8615916955017301,
+    "resmi_yeni": null,
+    "slayt": 1.0,
+    "tablo": 0.8554216867469879,
+    "taranmis": 0.8316221765913757
+   },
+   "olmamali": {
+    "akademik": null,
+    "el_yazisi": null,
+    "fis_fatura_form": null,
+    "formul": null,
+    "kitap": null,
+    "resmi_eski": null,
+    "resmi_yeni": null,
+    "slayt": null,
+    "tablo": null,
+    "taranmis": null
+   }
+  },
+  "test_sayisi": {
+   "metin": 14639,
+   "turkce/sapka": 1490,
+   "turkce/buyuk_I": 2739,
+   "turkce/diger": 54154,
+   "sayi": 16562,
+   "tablo": 5711,
+   "formul": 258,
+   "tire": 1501,
+   "olmamali": 0
+  },
+  "birim_orani": {
+   "metin": 0.8110526675319353,
+   "turkce/sapka": 0.8624161073825504,
+   "turkce/buyuk_I": 0.9280759401241329,
+   "turkce/diger": 0.9600398862503231,
+   "sayi": 0.9140804250694361,
+   "tablo": 0.8245491157415514,
+   "formul": 0.899732945736434,
+   "tire": 0.8727514990006662,
+   "olmamali": 0.0
+  },
+  "teshis": {
+   "metin_aksan": 501,
+   "metin_diger": 1811,
+   "turkce_ı/i": 168,
+   "turkce_atlanan": 1604,
+   "turkce_şapka": 213,
+   "turkce_ğ/g": 85,
+   "turkce_fazla_aksan": 118,
+   "kapsam_eksik": 52,
+   "ust_alt_parca": 763,
+   "ust_alt_bulunan": 69,
+   "sayi_ayirici_cevrildi": 23,
+   "formul_kalan": 51,
+   "sayi_eksik_yanlis": 105,
+   "sira_bulunamadi": 13,
+   "turkce_diger": 31,
+   "turkce_ü/u": 19,
+   "turkce_ş/s": 66,
+   "turkce_ç/c": 52,
+   "metin_buyuk_kucuk": 29,
+   "sayi_bicim": 331,
+   "turkce_İ/I": 83,
+   "tablo_hucre_yok": 398,
+   "temel_yabanci_alfabe": 3,
+   "sira_ters": 2,
+   "sayi_vision_celiskili_kalan": 7,
+   "tablo_iliski": 325,
+   "tablo_tablo_yok": 132,
+   "temel_uydurma": 19,
+   "turkce_ö/o": 4,
+   "temel_tekrar": 9
+  },
+  "iz_temel_degil": 85.83615208583124,
+  "iz_incelenmis": 86.0554208310047,
+  "iz_sentetik_haric": 85.74052364886354,
+  "ayrik": {
+   "skor": 85.96263762874779,
+   "kategori": {
+    "akademik": 85.03625640280515,
+    "el_yazisi": 63.941543039989725,
+    "fis_fatura_form": 88.59273892031948,
+    "formul": 89.46113636363637,
+    "kitap": 92.88689997522901,
+    "resmi_eski": 86.18648314875058,
+    "resmi_yeni": 83.63308648182937,
+    "slayt": 94.67301051199884,
+    "tablo": 88.33281201126056,
+    "taranmis": 86.88240943165869
+   }
+  },
+  "hukum": {
+   "temiz": 0.23583910829089083,
+   "duzeltilebilir": 0.3062382065625783,
+   "guvenilmez": 0.45792268514653084,
+   "kategori_temiz": {
+    "akademik": 0.18333333333333332,
+    "el_yazisi": 0.08,
+    "fis_fatura_form": 0.14,
+    "formul": 0.11666666666666667,
+    "kitap": 0.38,
+    "resmi_eski": 0.13793103448275862,
+    "resmi_yeni": 0.4,
+    "slayt": 0.4857142857142857,
+    "tablo": 0.35,
+    "taranmis": 0.0847457627118644
+   },
+   "en_kotu_kategori": "el_yazisi",
+   "en_kotu_kategori_temiz": 0.08,
+   "ceza": 9.13489753788476,
+   "kategori_kullanilabilirlik": {
+    "akademik": 0.6442513841443583,
+    "el_yazisi": 0.3146315563003591,
+    "fis_fatura_form": 0.5544595431400521,
+    "formul": 0.6078451759859795,
+    "kitap": 0.7647867298324621,
+    "resmi_eski": 0.6646621891677498,
+    "resmi_yeni": 0.7103922879174237,
+    "slayt": 0.7972244094538057,
+    "tablo": 0.6497177094549149,
+    "taranmis": 0.5100111870144312
+   },
+   "ornek_turleri": {
+    "orta/turkce": 565,
+    "orta/harf": 1138,
+    "orta/buyuk_kucuk": 71,
+    "orta/sira": 92,
+    "hafif/noktalama": 45,
+    "kritik/yanlis_kelime": 243,
+    "kritik/sayi": 181,
+    "kritik/eksik": 24,
+    "orta/tire": 46,
+    "orta/eksik": 64,
+    "orta/fazla": 46,
+    "orta/turkce_kelime": 58,
+    "kritik/fazla": 22,
+    "orta/tablo_yapisi": 36,
+    "kritik/eksik_metin": 14,
+    "orta/formul_kucuk_fark": 32,
+    "orta/aksan": 7,
+    "kritik/tablo_hucre_yeri": 49,
+    "kritik/harf": 5,
+    "kritik/formul": 9,
+    "hafif/buyuk_kucuk_baslik": 7,
+    "kritik/felaket": 9,
+    "orta/formul_buyuk_kucuk": 4,
+    "orta/dipnot_isareti": 1
+   }
+  },
+  "temiz": {
+   "skor": 23.583910829089085
+  },
+  "kullanilabilirlik": {
+   "skor": 62.17982172411537
+  },
+  "tob": {
+   "skor": 83.85797032761292,
+   "metin_tr": 73.58325231114553,
+   "tablo": 80.96198722210914,
+   "formul": 97.02867144958408,
+   "temel_degil": 83.85797032761292
+  },
+  "duyarlilik": {
+   "yarilanma3_turkce2.5": 66.3241623356539,
+   "yarilanma10_turkce2.5": 80.07974923509438,
+   "yarilanma5_turkce1.0": 75.63806653219191
+  },
+  "ek_olcu": {
+   "kapi": 0.022409200968523002,
+   "kapsam": 0.9640736530953367,
+   "fazlalik": 0.05352879226061905,
+   "chrf_p": 0.9590954972232355,
+   "chrf_r": 0.9525891657351782,
+   "chrf": 0.9525043364290596,
+   "der_eksik": 0.009362746276406833,
+   "der_fazla": 0.0012317168833517462,
+   "nokta": 0.007152015358109919,
+   "morf": {
+    "kelime": 119352,
+    "yalniz_aksan": 671,
+    "gercek_kelime": 1227,
+    "ek": 788,
+    "kok": 497,
+    "cozumsuz": 315,
+    "eksik_kelime": 295,
+    "buyuk_kucuk": 30,
+    "olumsuzluk": 5
+   },
+   "kok_dogruluk": 0.9933641664990951,
+   "ek_dogruluk": 0.9933557879214424
+  },
+  "tob_v2": {
+   "skor": 73.05666728082414
+  }
  }
 }
